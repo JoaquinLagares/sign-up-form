@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="body">
+        <div class="img-container">
+            <img src="picture.jpg" alt="">
+            <div class="title-container">
+                <div class="center page-title" id="">My page </div>
+            </div>
+
+        </div>
+        <div class="form-container">
+            <div class="text">
+                <p class="roboto">This is not a real online service! You know you need something lik this in your life to help you realize your deepest dreams.</p>
+                <p class="roboto">Sign up <span class="italic-text">now</span> to get started.</p>
+                <br>
+                <p class="roboto">You <span class="italic-text">know </span>you want to</p>
+            </div>
+            <form action="">
+                <h3 class="roboto">Let's do this!</h3>
+                <div class="row">
+                    <div class="form-group">
+                        <label for="first_name">FIRST NAME</label>
+                        <input type="text" name="first_name" id="">
+                    </div>
+                    <div class="form-group">
+                        <label for="last_name">LAST NAME</label>
+                        <input type="text" name="last_name" id="">
+                    </div>
+                </div>
+
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">PHONE NUMBER</label>
+                        <input type="number" name="" id="">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="password">PASSWORD</label>
+                        <input type="password" name="password" required pattern="(?=.*[A-Z])(?=.*\d).{6,}">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm_password">CONFIRM PASSWORD</label>
+                        <input type="password" name="confirm_password" required pattern="(?=.*[A-Z])(?=.*\d).{6,}">
+                    </div>
+                </div>
+
+            </form>
+            <button class="roboto">Create Account</button>
+            <p class="roboto">Already have an account? <a href="#"> Log in</a></p>
+        </div>
+
+
+    </div>
+</body>
+
+</html>
